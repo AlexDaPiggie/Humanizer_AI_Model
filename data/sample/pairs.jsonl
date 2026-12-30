@@ -1,0 +1,3 @@
+{"id": "s1", "group_id": "d1", "ai_text": "It is important to note that regular exercise offers numerous benefits.", "human_text": "Regular exercise helps in a lot of ways.", "source": "handwritten", "license": "project-owned", "split": "train"}
+{"id": "s2", "group_id": "d2", "ai_text": "In conclusion, effective communication is paramount to team success.", "human_text": "Teams do better when people talk to each other.", "source": "handwritten", "license": "project-owned", "split": "val"}
+{"id": "s3", "group_id": "d3", "ai_text": "The city boasts a rich tapestry of culinary experiences.", "human_text": "There's plenty of good food in the city.", "source": "handwritten", "license": "project-owned", "split": "test"}

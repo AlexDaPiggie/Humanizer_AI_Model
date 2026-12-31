@@ -2,7 +2,7 @@
 
 Rules for every coding agent (Claude Code, Codex, Gemini). Edit this file, not `CLAUDE.md` or
 `GEMINI.md`, which only point here. Folder map: `README.md`. Goals, scoring, budget:
-`research_notes/project_plan.md`.
+`research_notes/project_plan.md`, which is local and not in git, so it may be missing. Never commit it.
 
 ## Commands
 

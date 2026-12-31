@@ -3,6 +3,9 @@
 !/datasets/sample_text_pairs/
 /model_checkpoints/
 
+# Private notes, kept on this machine only.
+/research_notes/
+
 .env
 __pycache__/
 *.egg-info/

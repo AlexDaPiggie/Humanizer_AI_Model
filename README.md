@@ -29,9 +29,6 @@ humanizer/                  All Python code
 datasets/                   Local data; only the tiny sample is in git
 model_checkpoints/ *        Local weights, not in git
 experiment_configs/ *       One settings file per run
-research_notes/             Project plan, paper summaries, findings
 tests/                      Tests
 experiments.csv             Log of every run
 ```
-
-Goals, stages, budget and scoring: `research_notes/project_plan.md`.

@@ -1,10 +1,7 @@
-# Leading slash matters: src/humanizer/data must stay tracked.
-/data/raw/*
-/data/interim/*
-/data/processed/*
-/models/*
-!/data/*/.gitkeep
-!/models/.gitkeep
+# Real data and weights live on Hugging Face, not in git.
+/datasets/*
+!/datasets/sample_text_pairs/
+/model_checkpoints/
 
 .env
 __pycache__/

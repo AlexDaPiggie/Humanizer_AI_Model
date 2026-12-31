@@ -14,4 +14,4 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: ruff check .
       - run: pytest
-      - run: python -m humanizer.data.validate data/sample/pairs.jsonl
+      - run: python -m humanizer.dataset_building.validate_text_pairs datasets/sample_text_pairs/text_pairs.jsonl

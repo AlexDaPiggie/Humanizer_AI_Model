@@ -1,1 +1,1 @@
-date,owner,stage,change,config,data_version,base_model,val_score,runtime,output_path
+date,owner,stage,change,config,dataset_version,base_model,validation_pass_rate,test_pass_rate,runtime,cost_usd,output_path

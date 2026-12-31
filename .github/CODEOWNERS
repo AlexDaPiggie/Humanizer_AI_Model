@@ -1,7 +1,0 @@
-# Replace the names with real GitHub usernames, then remove the leading "# ".
-# /src/humanizer/data/        @DATA_OWNER
-# /src/humanizer/training/    @TRAINING_OWNER
-# /src/humanizer/finetuning/  @FINETUNING_OWNER
-# Shared handoffs need both people:
-# /docs/                      @DATA_OWNER @TRAINING_OWNER
-# /src/humanizer/evaluation/  @DATA_OWNER @TRAINING_OWNER
